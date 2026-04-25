@@ -7,7 +7,7 @@ I build AI-assisted products for English learners and teachers, with a focus on 
 I work across product, engineering, and applied AI. My current direction is a connected ESL product stack: live learner products, teacher tools, and voice workflows that share context instead of operating as isolated apps.
 
 [![Website](https://img.shields.io/badge/Website-charliecrowley.com-111827?style=flat-square)](https://charliecrowley.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-charliecrowley-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/charliecrowley)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-charlie--crowley-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/charlie-crowley-4bb88b231/)
 [![GitHub](https://img.shields.io/badge/GitHub-CharlesCrowley-181717?style=flat-square&logo=github)](https://github.com/CharlesCrowley)
 [![Email](https://img.shields.io/badge/Email-charlescrowleydev%40gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:charlescrowleydev@gmail.com)
 
